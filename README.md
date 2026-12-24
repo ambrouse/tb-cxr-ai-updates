@@ -32,6 +32,7 @@ python -I code/viec5.py dhaka du-lieu/dhaka ket-qua                             
 python -I code/viec5.py hcm "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua         # Ho Chi Minh City, people missed by older-version score
 python -I code/bang_hinh.py                   # Table 1, Table S2, Figure 1
 python -I code/bang_hinh5.py                  # Table 2, Figures 2 and 3
+python -I code/viec6.py                       # exploratory: refer people positive with either version (Table S12)
 ```
 
 ## Part 2: open model (PyTorch, Transformers, pydicom, Pillow, Requests)
@@ -62,7 +63,7 @@ python -I code/bang_hinh4.py                  # Table 3 and Figure 4
 | `code/viec3/chay.py` | Cross-validation, choice of settings, scoring and bootstrap |
 | `code/viec3/lora.py` | LoRA updates |
 | `code/kiem_doc_lap.py` | Independent recount |
-| `ket-qua/viec2.json`, `viec5-dhaka.json`, `viec5-hcm.json`, `viec5-do-nhay-bang.json` | Results for the commercial software |
+| `ket-qua/viec2.json`, `viec5-dhaka.json`, `viec5-hcm.json`, `viec5-do-nhay-bang.json`, `viec6-song-song.json` | Results for the commercial software |
 | `ket-qua/viec34.json`, `viec34-lan-luot.json` | Results for the open model |
 | `ket-qua/viec34.npz`, `viec34-lora.npz`, `viec34-lan-luot.npz` | Score of every person from every model and seed |
 

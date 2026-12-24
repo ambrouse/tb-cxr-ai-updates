@@ -1,0 +1,92 @@
+{
+ "INSIGHT CXR 3.1.0.0 -> 3.9.0.1": {
+  "nguoi_benh": 280,
+  "ban_cu": {
+   "bat": 253,
+   "do_nhay": 0.9035714285714286,
+   "duong_tinh": 0.579394387001477,
+   "sot_nguoi_cu": 0
+  },
+  "ban_moi": {
+   "bat": 253,
+   "do_nhay": 0.9035714285714286,
+   "duong_tinh": 0.6030280649926145,
+   "sot_nguoi_cu": 11
+  },
+  "mot_trong_hai": {
+   "bat": 264,
+   "do_nhay": 0.9428571428571428,
+   "duong_tinh": 0.6613737075332349,
+   "sot_nguoi_cu": 0
+  },
+  "ban_moi_cung_so_xet_nghiem": {
+   "bat": 261,
+   "do_nhay": 0.9321428571428572,
+   "duong_tinh": 0.6610044313146234,
+   "sot_nguoi_cu": 5,
+   "nguong": 0.4
+  },
+  "xet_nghiem_them_so_voi_ban_cu": 0.14149139579349912,
+  "xet_nghiem_them_so_voi_ban_moi": 0.0967544396815676
+ },
+ "CAD4TB 6 -> CAD4TB 7": {
+  "nguoi_benh": 3048,
+  "ban_cu": {
+   "bat": 2752,
+   "do_nhay": 0.9028871391076115,
+   "duong_tinh": 0.48393908897482485,
+   "sot_nguoi_cu": 0
+  },
+  "ban_moi": {
+   "bat": 2739,
+   "do_nhay": 0.8986220472440944,
+   "duong_tinh": 0.38961392862134836,
+   "sot_nguoi_cu": 113
+  },
+  "mot_trong_hai": {
+   "bat": 2852,
+   "do_nhay": 0.9356955380577427,
+   "duong_tinh": 0.5071075960179533,
+   "sot_nguoi_cu": 0
+  },
+  "ban_moi_cung_so_xet_nghiem": {
+   "bat": 2886,
+   "do_nhay": 0.9468503937007874,
+   "duong_tinh": 0.5070968410753388,
+   "sot_nguoi_cu": 30,
+   "nguong": 21.0
+  },
+  "xet_nghiem_them_so_voi_ban_cu": 0.047874841216502206,
+  "xet_nghiem_them_so_voi_ban_moi": 0.301564340403222
+ },
+ "qXR 2 -> qXR 3": {
+  "nguoi_benh": 3048,
+  "ban_cu": {
+   "bat": 2760,
+   "do_nhay": 0.905511811023622,
+   "duong_tinh": 0.44204724409448815,
+   "sot_nguoi_cu": 0
+  },
+  "ban_moi": {
+   "bat": 2750,
+   "do_nhay": 0.902230971128609,
+   "duong_tinh": 0.3800747720884002,
+   "sot_nguoi_cu": 98
+  },
+  "mot_trong_hai": {
+   "bat": 2848,
+   "do_nhay": 0.9343832020997376,
+   "duong_tinh": 0.46169848887232284,
+   "sot_nguoi_cu": 0
+  },
+  "ban_moi_cung_so_xet_nghiem": {
+   "bat": 2877,
+   "do_nhay": 0.9438976377952756,
+   "duong_tinh": 0.45764824348879457,
+   "sot_nguoi_cu": 22,
+   "nguong": 40.0
+  },
+  "xet_nghiem_them_so_voi_ban_cu": 0.044455078140096305,
+  "xet_nghiem_them_so_voi_ban_moi": 0.2147569972493153
+ }
+}
