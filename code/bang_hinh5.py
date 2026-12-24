@@ -3,7 +3,7 @@
 python -I code/bang_hinh5.py   (cần numpy, matplotlib; đọc du-lieu/, ket-qua/viec2.json, ket-qua/viec5-dhaka.json; ghi vào ket-qua/)
 Số trong bảng lấy từ file kết quả; phần vẽ tính lại từ số liệu thô và phải khớp với file kết quả thì mới ghi ra.
 """
-import json, sys
+import json, re, sys
 from pathlib import Path
 import numpy as np
 GOC = Path(__file__).resolve().parent.parent
@@ -19,7 +19,8 @@ MAT, THEM, NEN = "#f47230", "#257de0", "#b0b0b0"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"],
                      "font.size": 8.5, "text.color": MUC, "axes.labelcolor": PHU, "axes.edgecolor": TRUC,
                      "xtick.color": PHU, "ytick.color": PHU, "axes.linewidth": .8, "pdf.fonttype": 42})
-LOAI = {"nhay": "Same sensitivity", "xn": "Same number of tests", "giu": "Threshold unchanged"}
+LOAI = {"nhay": "Approximately 90% sensitivity", "xn": "Same number of Xpert tests", "giu": "Unchanged threshold"}
+BAN = lambda t: re.sub(r" (?=\d)", " v", t)  # "CAD4TB 6" -> "CAD4TB v6"
 
 # ---------- gom số: mỗi lần cập nhật một mục ----------
 k2, kd = json.loads((RA / "viec2.json").read_text()), json.loads((RA / "viec5-dhaka.json").read_text())
@@ -51,33 +52,37 @@ for x in MUC_CN:
 
 # ---------- Bảng 2 ----------
 so = lambda t, le: f"{t:g}" if le == 0 and abs(t - round(t, 1)) < 1e-9 else f"{t:.{le or 1}f}"
-md = ["| Software and place | New threshold set for | Thresholds, older and newer | People flagged, older and newer version, % | Detected, older and newer version | Detected by both | Lost | Gained | Missed by both | Lost per 100 detected by the older version (95% CI) |",
+md = ["| Threshold of the newer version | Threshold abnormality score, older/newer | Classified as positive, %, older/newer | Detected by older version, n (%) | Detected by newer version, n (%) | Detected by both versions, n | Detected by older version only, n | Detected by newer version only, n | Missed by both versions, n | Proportion missed by newer version*, % (95% CI) |",
       "|---|---|---|---|---|---|---|---|---|---|"]
 
 
-def dong(ten, loai, r, le, dam=False):
-    q = "**" if dam else ""; lo, hi = r["ktc95"]; a = r["ca_hai_bao"] + r["bi_mat"]; b = r["ca_hai_bao"] + r["duoc_them"]
-    return (f"| {ten} | {q}{loai}{q} | {so(r['nguong'][0], le)}, {so(r['nguong'][1], le)} | {r['bao'][0]:.1f}, {r['bao'][1]:.1f} | {a:,}, {b:,} | {r['ca_hai_bao']:,} | "
-            f"{q}{r['bi_mat']}{q} | {r['duoc_them']} | {r['ca_hai_sot']} | {q}{100 * r['bi_mat'] / a:.1f} ({100 * lo:.1f} to {100 * hi:.1f}){q} |")
+def dong(ten, r, le):
+    lo, hi = r["ktc95"]; a = r["ca_hai_bao"] + r["bi_mat"]; b = r["ca_hai_bao"] + r["duoc_them"]; n = a + r["duoc_them"] + r["ca_hai_sot"]
+    return (f"| {ten} | {so(r['nguong'][0], le)}/{so(r['nguong'][1], le)} | {r['bao'][0]:.1f}/{r['bao'][1]:.1f} | {a:,} ({100 * a / n:.1f}) | {b:,} ({100 * b / n:.1f}) | {r['ca_hai_bao']:,} | "
+            f"{r['bi_mat']} | {r['duoc_them']} | {r['ca_hai_sot']} | {100 * r['bi_mat'] / a:.1f} ({100 * lo:.1f}–{100 * hi:.1f}) |")
+
+
+nhom = lambda ten, noi, n: f"| **{ten}, {noi} (n = {n:,})** |" + " |" * 9  # dòng tên nhóm, chiếm cả hàng
 
 
 for x in MUC_CN:
-    for i, (ten, r) in enumerate(x["r"].items()):
-        md.append(dong(f"**{x['ten']}**, {x['noi']}, {int(x['benh'].sum()):,} with TB" if i == 0 else "", LOAI[ten] + ("*" if x["ti_le"] is None and i == 0 else ""), r, x["le"], i == 0))
+    a_, b_ = x["ten"].rsplit(" to ", 1); md.append(nhom(f"{BAN(a_)} and v{b_}", x["noi"], int(x["benh"].sum())))
+    md += [dong(LOAI[ten] + ("†" if x["ti_le"] is None and ten == "nhay" else ""), r, x["le"]) for ten, r in x["r"].items()]
 bao = {t: dk["cap"][k]["giu_nguong_cu"]["ti_le_bao_cu"] for t, k in (("CAD4TB 6", "CAD4TB 6 -> CAD4TB 7"), ("qXR 2", "qXR 2 -> qXR 3"))} | \
       {t: dk["cap"][k]["ti_le_bao_moi"] for t, k in (("CAD4TB 7", "CAD4TB 6 -> CAD4TB 7"), ("qXR 3", "qXR 2 -> qXR 3"))}
 for i, (c, tc, m, tm) in enumerate(w.DOI_HANG):
     r = dk["doi_hang"][f"{c} -> {m}"] | {"bao": [100 * bao[c], 100 * bao[m]]}
-    md += ["| **Switching product instead of updating**, Dhaka, 3,048 with TB |" + " |" * 9] if i == 0 else []
-    md.append(dong(f"{c} to {m}", LOAI["nhay"], r, 0))
+    md += [nhom("Switch between products at approximately 90% sensitivity", "Dhaka", int(b_dk[mot].sum()))] if i == 0 else []
+    md.append(dong(f"{BAN(c)} to {BAN(m)}", r, 0))
 mc = [("p < 0.001" if (p := x["r"]["giu"]["mcnemar_p"]) < .001 else f"p = {p:.2f}") for x in MUC_CN]
-(RA / "bang2.md").write_text("\n".join(md) + "\n\nThresholds for the same sensitivity are those published by the original investigators for about 90% sensitivity [1,3]. "
+(RA / "bang2.md").write_text("\n".join(md) + "\n\nCI: confidence interval; n: number of people with TB; TB: tuberculosis. The thresholds for approximately 90% sensitivity are those of the original studies [1,3]. "
+                             "In Dhaka, the percentage classified as positive was weighted to a TB prevalence of 19%. For switches between products, the first product is shown as the older version and the second as the newer version. "
                              f"Exact McNemar test at the unchanged threshold: {mc[0]} for INSIGHT CXR, {mc[1]} for CAD4TB and {mc[2]} for qXR. "
-                             "In Dhaka, the percentage of people flagged is weighted to a TB prevalence of 19%. For a switch of product, “older” means the first product named and “newer” the second. Results for Dhaka with all 12,890 films are in Table S3. *Registered primary outcome. CI: confidence interval.\n")
+                             "*Detected by older version only divided by detected by older version. †Registered primary outcome.\n")
 
 
 def nhan(a, i, ten, phu):
-    a.annotate(f"{'ABC'[i]}. {ten}", (0, 1), (0, 15), xycoords="axes fraction", textcoords="offset points", fontsize=8.5, weight="bold", color=MUC, va="bottom")
+    a.annotate(f"({'ABC'[i]}) {ten}", (0, 1), (0, 15), xycoords="axes fraction", textcoords="offset points", fontsize=8.5, weight="bold", color=MUC, va="bottom")
     a.annotate(phu, (0, 1), (0, 4), xycoords="axes fraction", textcoords="offset points", fontsize=8, color=PHU, va="bottom")
 
 
@@ -96,17 +101,16 @@ for i, (a, x) in enumerate(zip(ax, MUC_CN)):
     for dk_, mau, dau in ((bc & ~bm, MAT, "v"), (~bc & bm, THEM, "^")):
         a.scatter(c[dk_], m[dk_], s=22 if it else 11, c=mau, marker=dau, ec="white", lw=.4 if it else .25, zorder=4)
     a.axvline(tc, color=PHU, lw=.9, ls=(0, (5, 3)), zorder=3); a.axhline(tm, color=PHU, lw=.9, ls=(0, (5, 3)), zorder=3)
-    a.set(xlim=(0, toi * 1.01), ylim=(0, toi * 1.01), xlabel="Score, older version", aspect="equal"); a.set_xticks(np.linspace(0, toi, 6)); a.set_yticks(np.linspace(0, toi, 6))
-    nhan(a, i, x["ten"], f"{x['noi']}: {r['bi_mat']} lost, {r['duoc_them']} gained of {len(c):,}")
+    a_, b_ = x["ten"].rsplit(" to ", 1); a.set(xlim=(0, toi * 1.01), ylim=(0, toi * 1.01), xlabel=f"Abnormality score, v{a_.split()[-1]}", ylabel=f"Abnormality score, v{b_}", aspect="equal"); a.set_xticks(np.linspace(0, toi, 6)); a.set_yticks(np.linspace(0, toi, 6))
+    nhan(a, i, a_.rsplit(" ", 1)[0], f"{x['noi']} (n = {len(c):,})")
     a.spines[["top", "right"]].set_visible(False); a.tick_params(labelsize=7.5)
-ax[0].set_ylabel("Score, newer version")
 diem_ = lambda mau, dau, co: plt.Line2D([], [], color=mau, marker=dau, ls="", ms=co, mec="white", mew=.4)
 fig.legend([diem_(NEN, "o", 5), diem_(MAT, "v", 6.5), diem_(THEM, "^", 6.5), plt.Line2D([], [], color=PHU, lw=.9, ls=(0, (5, 3)))],
-           ["Same result in both versions", "Lost after the update", "Gained after the update", "Threshold"], loc="outside upper center", ncols=4, frameon=False, fontsize=8.5, handletextpad=.4, columnspacing=1.6)
+           ["Same result with both versions", "Detected by older version only", "Detected by newer version only", "Threshold"], loc="outside upper center", ncols=4, frameon=False, fontsize=8.5, handletextpad=.4, columnspacing=1.6)
 luu(fig, "hinh2-diem-hai-ban")
 
 # ---------- Hình 3: mất và thêm khi đổi ngưỡng bản mới ----------
-fig, ax = plt.subplots(1, 3, figsize=(7.4, 2.85), sharey=True, layout="constrained")
+fig, ax = plt.subplots(1, 3, figsize=(7.4, 3.05), sharey=True, layout="constrained")
 DAU = {"nhay": ("o", 5.5), "xn": ("s", 5.2), "giu": ("D", 5)}
 CHU = [{"nhay": (13, -7, "left"), "xn": (-6, -9, "right"), "giu": (0, 6, "center")},
        {"nhay": (1, 10, "left"), "xn": (4, 6, "left"), "giu": (6, 2, "left")},
@@ -122,12 +126,12 @@ for i, (a, x) in enumerate(zip(ax, MUC_CN)):
         for y, mau in ((100 * r["duoc_them"] / n, THEM), (100 * r["bi_mat"] / n, MAT)):
             a.plot([r["bao"][1]], [y], marker=DAU[ten][0], ms=DAU[ten][1], color=mau, mec="white", mew=.8, ls="", zorder=5)
         a.annotate(f"{100 * r['bi_mat'] / n:.1f}", (r["bao"][1], 100 * r["bi_mat"] / n), (dx, dy), textcoords="offset points", ha=canh, fontsize=7.5, zorder=6)
-    a.set(xlim=(25, 90), ylim=(0, 16), xlabel="People flagged by the newer version, %")
-    nhan(a, i, x["ten"], x["noi"])
+    a.set(xlim=(25, 90), ylim=(0, 16), xlabel="People classified as positive\nby newer version (%)")
+    nhan(a, i, x["ten"].rsplit(" to ", 1)[0].rsplit(" ", 1)[0], x["noi"])
     a.spines[["top", "right"]].set_visible(False); a.tick_params(labelsize=7.5)
-ax[0].set_ylabel("Per 100 people with TB\ndetected by the older version")
+ax[0].set_ylabel("Relative to number of people with TB\ndetected by older version (%)")
 xam = lambda k: plt.Line2D([], [], color=PHU, marker=DAU[k][0], ls="", ms=DAU[k][1], mec="white", mew=.5)
-fig.legend([plt.Line2D([], [], color=MAT, lw=1.8), plt.Line2D([], [], color=THEM, lw=1.8), *(xam(k) for k in LOAI)], ["Lost", "Gained", *LOAI.values()],
-           loc="outside upper center", ncols=5, frameon=False, fontsize=8.5, handletextpad=.5, columnspacing=1.6)
+fig.legend([plt.Line2D([], [], color=MAT, lw=1.8), plt.Line2D([], [], color=THEM, lw=1.8), *(xam(k) for k in LOAI)], ["Detected by older version only", "Detected by newer version only", *LOAI.values()],
+           loc="outside upper center", ncols=3, frameon=False, fontsize=8.5, handletextpad=.5, columnspacing=1.6)
 luu(fig, "hinh3-theo-so-xet-nghiem")
 print("Bảng 2, Hình 2, Hình 3: đã ghi, số vẽ khớp file kết quả ở", sum(len(x["r"]) for x in MUC_CN), "chỗ")

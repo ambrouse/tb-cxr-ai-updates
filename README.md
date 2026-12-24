@@ -1,6 +1,6 @@
-# Code and results: people with tuberculosis lost after updates of chest X-ray AI
+# Code and results: tuberculosis cases missed after updates of chest X-ray AI software
 
-This repository reproduces the counts, tables and figures of the manuscript *Same Sensitivity, Different Patients: People with Tuberculosis Lost After Updates of Chest X-ray AI*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8 (under embargo until 22 December 2027); the registered file is included here.
+This repository reproduces the counts, tables and figures of the manuscript *Tuberculosis cases missed after updates of chest X-ray artificial intelligence software: a retrospective diagnostic accuracy study*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8 (under embargo until 22 December 2027); the registered file is included here.
 
 ## Plans
 
@@ -29,7 +29,7 @@ python code/thu_viec2.py                      # tests on synthetic data
 python -I code/viec2.py "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua            # Ho Chi Minh City
 python -I code/thu_viec5.py                   # tests on synthetic data
 python -I code/viec5.py dhaka du-lieu/dhaka ket-qua                                                     # Dhaka
-python -I code/viec5.py hcm "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua         # Ho Chi Minh City, lost cases by older-version score
+python -I code/viec5.py hcm "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua         # Ho Chi Minh City, people missed by older-version score
 python -I code/bang_hinh.py                   # Table 1, Table S2, Figure 1
 python -I code/bang_hinh5.py                  # Table 2, Figures 2 and 3
 ```
@@ -48,14 +48,14 @@ cp <working folder>/lora.npz ket-qua/viec34-lora.npz
 python code/viec3/chay.py --ra ket-qua/viec34 --gop ket-qua/viec34-lora.npz     # add LoRA; also recalculates all results from the saved scores, without training
 python code/viec3/noi_cu.py --dac-trung nguon.npz hcm.npz --goc goc.pt --ra ket-qua/viec34-noi-cu.json
 python code/viec3/tham_do.py ket-qua/viec34                              # exploratory analyses (Tables S9 to S11)
-python code/kiem_doc_lap.py                   # independent recount of lost and gained cases from the saved scores
+python code/kiem_doc_lap.py                   # independent recount from the saved scores
 python -I code/bang_hinh4.py                  # Table 3 and Figure 4
 ```
 
 | File | Purpose |
 |---|---|
-| `code/viec2.py` | Lost and gained cases in Ho Chi Minh City |
-| `code/viec5.py` | Lost and gained cases in Dhaka; first checks that the published accuracy is reproduced |
+| `code/viec2.py` | People with TB detected by only one version in Ho Chi Minh City |
+| `code/viec5.py` | People with TB detected by only one version in Dhaka; first checks that the published accuracy is reproduced |
 | `code/viec3/anh.py` | Image processing shared by all datasets |
 | `code/viec3/dac_trung.py` | Labels of each dataset and feature extraction |
 | `code/viec3/moe.py` | Classifier with six experts and the updating methods |
@@ -68,7 +68,7 @@ python -I code/bang_hinh4.py                  # Table 3 and Figure 4
 
 Temperature: the scripts were written for a shared machine. They pause when its hottest sensor reaches 68 °C and continue below 64 °C, which does not change any result. Many workstations run hotter than that; there, raise `MUC` and `TRAN` in `code/viec3/anh.py` and set `MUC_NHIET` to a file with the two limits, for example `85 80`.
 
-In the result files, `mat` or `bi_mat` is lost, `them` or `duoc_them` is gained, `ca_hai_bao` is detected by both, `ca_hai_sot` is missed by both, `nguong` is threshold, `do_nhay` is sensitivity, `ktc` is the 95% confidence interval, `chinh` is the primary and `phu` the secondary number of tests. Methods: `chi_doi_seed` new random seed only, `toan_bo` full retraining, `lwf` Learning without Forgetting, `fd` Focal Distillation, `nhanh` one branch per site, `cua_ta` selected experts (proposed), `ngau_nhien` random experts, `lora` LoRA.
+In the plans, code and result files, people with TB detected by the older version only are called "lost" (`mat`, `bi_mat`), and those detected by the newer version only are called "gained" (`them`, `duoc_them`). The manuscript describes them as missed by the newer version and detected by the newer version only. The number lost per 100 people detected by the older version is the proportion missed (%) in the manuscript. Other names: `ca_hai_bao` is detected by both, `ca_hai_sot` is missed by both, `nguong` is threshold, `do_nhay` is sensitivity, `ktc` is the 95% confidence interval, `chinh` is the primary and `phu` the secondary number of tests. Methods: `chi_doi_seed` new random seed only, `toan_bo` full retraining, `lwf` Learning without Forgetting, `fd` Focal Distillation, `nhanh` separate branch, `cua_ta` selected experts (proposed method), `ngau_nhien` randomly selected experts (control), `lora` LoRA.
 
 ## Versions
 
