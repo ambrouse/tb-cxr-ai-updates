@@ -1,6 +1,14 @@
 # Code and results: people with tuberculosis lost after updates of chest X-ray AI
 
-This repository reproduces the counts, tables and figures of the manuscript *Same Sensitivity, Different Patients: People with Tuberculosis Lost After Updates of Chest X-ray AI*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8 (under embargo until 22 December 2027).
+This repository reproduces the counts, tables and figures of the manuscript *Same Sensitivity, Different Patients: People with Tuberculosis Lost After Updates of Chest X-ray AI*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8 (under embargo until 22 December 2027); the registered file is included here.
+
+## Plans
+
+| File | Content |
+|---|---|
+| `ke-hoach-phan-tich.md` | Registered analysis plan, in Vietnamese. Fixed on 22 December 2026 before the person-level data were opened |
+| `phu-luc-viec-3-4.md` | Technical details of the open-model experiments, in Vietnamese. Fixed on 22 December 2026 before any image was downloaded |
+| `ke-hoach-bo-sung-3.md` | Amendment 3, in English: two more public datasets. Fixed on 24 December 2026 before their person-level files were downloaded |
 
 ## Data (not included)
 
@@ -55,6 +63,15 @@ python -I code/bang_hinh4.py                  # Table 3 and Figure 4
 Temperature: the scripts were written for a shared machine. They pause when its hottest sensor reaches 68 °C and continue below 64 °C, which does not change any result. Many workstations run hotter than that; there, raise `MUC` and `TRAN` in `code/viec3/anh.py` and set `MUC_NHIET` to a file with the two limits, for example `85 80`.
 
 In the result files, `mat` is lost, `them` is gained, `do_nhay` is sensitivity, `ktc` is the 95% confidence interval, `chinh` is the primary and `phu` the secondary number of tests. Methods: `chi_doi_seed` new random seed only, `toan_bo` full retraining, `lwf` Learning without Forgetting, `fd` Focal Distillation, `nhanh` one branch per site, `cua_ta` selected experts (proposed), `ngau_nhien` random experts, `lora` LoRA.
+
+## Part 3: two more public datasets (NumPy)
+
+```
+python -I code/thu_viec5.py                   # tests on synthetic data
+python -I code/viec5.py dhaka <folder with D6.csv, D7.csv, Q2.csv and Q3.csv> ket-qua
+```
+
+The four files are in the folder `2.0 Version Comparison/Data Input` of https://github.com/ZZQin/MachineBGD (commit 8c5d4ecd). Please do not use the other tables of that repository for this purpose: they hold more personal details than are needed.
 
 ## Versions
 
