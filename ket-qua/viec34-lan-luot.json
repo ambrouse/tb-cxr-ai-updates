@@ -1,0 +1,5599 @@
+{
+ "chinh": {
+  "model_goc": {
+   "bat": 226,
+   "xet_nghiem": 1696,
+   "do_nhay": 80.71428571428572,
+   "do_dac_hieu": 39.456342668863265
+  },
+  "cach": {
+   "chi_doi_seed": {
+    "mat": 11.0,
+    "them": 14.4,
+    "mat_tren_100": 4.867256637168142,
+    "mat_ktc": [
+     3.043478260869566,
+     6.9298245614035086
+    ],
+    "do_nhay": 81.92857142857144,
+    "do_nhay_ktc": [
+     77.92857142857143,
+     85.71428571428571
+    ],
+    "do_dac_hieu": 39.596375617792425,
+    "xet_nghiem": 1696.0,
+    "auc": 0.6593392562955989
+   },
+   "toan_bo": {
+    "mat": 23.0,
+    "them": 35.0,
+    "mat_tren_100": 10.176991150442477,
+    "mat_ktc": [
+     6.872246696035243,
+     13.866808510638299
+    ],
+    "do_nhay": 85.0,
+    "do_nhay_ktc": [
+     81.0,
+     88.64285714285714
+    ],
+    "do_dac_hieu": 39.9505766062603,
+    "xet_nghiem": 1696.0,
+    "auc": 0.7233999176276772
+   },
+   "lwf": {
+    "mat": 15.200000000000001,
+    "them": 27.799999999999997,
+    "mat_tren_100": 6.725663716814159,
+    "mat_ktc": [
+     4.266666666666667,
+     9.478271172470636
+    ],
+    "do_nhay": 85.21428571428572,
+    "do_nhay_ktc": [
+     81.35714285714286,
+     88.71428571428571
+    ],
+    "do_dac_hieu": 39.97528830313015,
+    "xet_nghiem": 1696.0,
+    "auc": 0.727587373499647
+   },
+   "fd": {
+    "mat": 5.800000000000001,
+    "them": 18.2,
+    "mat_tren_100": 2.5663716814159296,
+    "mat_ktc": [
+     1.1255411255411256,
+     4.377682403433476
+    ],
+    "do_nhay": 85.14285714285712,
+    "do_nhay_ktc": [
+     81.14285714285714,
+     88.85714285714286
+    ],
+    "do_dac_hieu": 39.9670510708402,
+    "xet_nghiem": 1696.0,
+    "auc": 0.7081048481995764
+   },
+   "nhanh": {
+    "mat": 19.8,
+    "them": 25.0,
+    "mat_tren_100": 8.761061946902656,
+    "mat_ktc": [
+     5.60737592652272,
+     12.212389380530974
+    ],
+    "do_nhay": 82.57142857142856,
+    "do_nhay_ktc": [
+     78.35535714285713,
+     86.57142857142857
+    ],
+    "do_dac_hieu": 39.67051070840198,
+    "xet_nghiem": 1696.0,
+    "auc": 0.6877715344787009
+   },
+   "cua_ta": {
+    "mat": 15.600000000000001,
+    "them": 25.6,
+    "mat_tren_100": 6.902654867256638,
+    "mat_ktc": [
+     3.946188340807175,
+     10.176991150442477
+    ],
+    "do_nhay": 84.28571428571429,
+    "do_nhay_ktc": [
+     80.0,
+     88.28571428571429
+    ],
+    "do_dac_hieu": 39.86820428336079,
+    "xet_nghiem": 1696.0,
+    "auc": 0.6832854789362202
+   },
+   "ngau_nhien": {
+    "mat": 21.6,
+    "them": 25.0,
+    "mat_tren_100": 9.557522123893806,
+    "mat_ktc": [
+     7.043447642375996,
+     12.327586206896552
+    ],
+    "do_nhay": 81.92857142857143,
+    "do_nhay_ktc": [
+     78.28571428571429,
+     85.35714285714285
+    ],
+    "do_dac_hieu": 39.596375617792425,
+    "xet_nghiem": 1696.0,
+    "auc": 0.6568489644622264
+   }
+  },
+  "so_sanh": {
+   "toan_bo - chi_doi_seed (Việc 3)": {
+    "chenh_mat": 5.309734513274336,
+    "chenh_mat_ktc": [
+     2.01754386,
+     8.899312928349998
+    ],
+    "p": 0.0014,
+    "chenh_do_nhay": 3.071428571428555,
+    "chenh_do_nhay_ktc": [
+     -1.2857142857142918,
+     7.357142857142875
+    ]
+   },
+   "cua_ta - toan_bo": {
+    "chenh_mat": -3.274336283185839,
+    "chenh_mat_ktc": [
+     -7.123287671,
+     0.5240749250499991
+    ],
+    "p": 0.0982,
+    "chenh_do_nhay": -0.7142857142857082,
+    "chenh_do_nhay_ktc": [
+     -4.785714285714278,
+     3.4285714285714306
+    ],
+    "p_holm": 0.3928
+   },
+   "cua_ta - lwf": {
+    "chenh_mat": 0.17699115044247904,
+    "chenh_mat_ktc": [
+     -3.463203463,
+     3.8964285713249955
+    ],
+    "p": 0.938,
+    "chenh_do_nhay": -0.9285714285714306,
+    "chenh_do_nhay_ktc": [
+     -4.571428571428569,
+     2.714285714285708
+    ],
+    "p_holm": 1.0
+   },
+   "cua_ta - fd": {
+    "chenh_mat": 4.336283185840708,
+    "chenh_mat_ktc": [
+     1.531914894,
+     7.373384536224998
+    ],
+    "p": 0.0018,
+    "chenh_do_nhay": -0.8571428571428328,
+    "chenh_do_nhay_ktc": [
+     -4.142857142857139,
+     2.357142857142861
+    ]
+   },
+   "cua_ta - nhanh": {
+    "chenh_mat": -1.8584070796460175,
+    "chenh_mat_ktc": [
+     -6.0664776575,
+     2.4
+    ],
+    "p": 0.3984,
+    "chenh_do_nhay": 1.7142857142857366,
+    "chenh_do_nhay_ktc": [
+     -2.5,
+     6.0
+    ],
+    "p_holm": 1.0
+   },
+   "cua_ta - ngau_nhien": {
+    "chenh_mat": -2.654867256637168,
+    "chenh_mat_ktc": [
+     -5.7275691697,
+     0.454545455
+    ],
+    "p": 0.1016,
+    "chenh_do_nhay": 2.357142857142861,
+    "chenh_do_nhay_ktc": [
+     -0.6428571428571391,
+     5.499999999999986
+    ]
+   }
+  },
+  "duoc_viet_giam_ca_mat": false
+ },
+ "phu": {
+  "model_goc": {
+   "bat": 211,
+   "xet_nghiem": 1568,
+   "do_nhay": 75.35714285714286,
+   "do_dac_hieu": 44.11037891268534
+  },
+  "cach": {
+   "chi_doi_seed": {
+    "mat": 10.600000000000001,
+    "them": 21.2,
+    "mat_tren_100": 5.023696682464456,
+    "mat_ktc": [
+     3.1884057971014492,
+     7.128712871287129
+    ],
+    "do_nhay": 79.14285714285715,
+    "do_nhay_ktc": [
+     74.92857142857143,
+     83.07142857142858
+    ],
+    "do_dac_hieu": 44.54695222405272,
+    "xet_nghiem": 1568.0,
+    "auc": 0.6593392562955989
+   },
+   "toan_bo": {
+    "mat": 21.8,
+    "them": 44.400000000000006,
+    "mat_tren_100": 10.33175355450237,
+    "mat_ktc": [
+     6.893122590235518,
+     14.095357142857141
+    ],
+    "do_nhay": 83.42857142857144,
+    "do_nhay_ktc": [
+     79.35535714285714,
+     87.21428571428571
+    ],
+    "do_dac_hieu": 45.04118616144975,
+    "xet_nghiem": 1568.0,
+    "auc": 0.7233999176276772
+   },
+   "lwf": {
+    "mat": 18.0,
+    "them": 37.8,
+    "mat_tren_100": 8.530805687203792,
+    "mat_ktc": [
+     5.687203791469194,
+     11.588920493024514
+    ],
+    "do_nhay": 82.42857142857143,
+    "do_nhay_ktc": [
+     78.42857142857143,
+     86.14285714285714
+    ],
+    "do_dac_hieu": 44.92586490939045,
+    "xet_nghiem": 1568.0,
+    "auc": 0.727587373499647
+   },
+   "fd": {
+    "mat": 5.6000000000000005,
+    "them": 26.6,
+    "mat_tren_100": 2.654028436018957,
+    "mat_ktc": [
+     1.1925470069942774,
+     4.4230769230769225
+    ],
+    "do_nhay": 82.85714285714286,
+    "do_nhay_ktc": [
+     78.71428571428571,
+     86.78571428571429
+    ],
+    "do_dac_hieu": 44.97528830313015,
+    "xet_nghiem": 1568.0,
+    "auc": 0.7081048481995764
+   },
+   "nhanh": {
+    "mat": 21.0,
+    "them": 32.800000000000004,
+    "mat_tren_100": 9.95260663507109,
+    "mat_ktc": [
+     6.569976205926888,
+     13.632493645512593
+    ],
+    "do_nhay": 79.57142857142857,
+    "do_nhay_ktc": [
+     75.07142857142857,
+     83.92857142857143
+    ],
+    "do_dac_hieu": 44.596375617792425,
+    "xet_nghiem": 1568.0,
+    "auc": 0.6877715344787009
+   },
+   "cua_ta": {
+    "mat": 15.4,
+    "them": 29.599999999999998,
+    "mat_tren_100": 7.298578199052133,
+    "mat_ktc": [
+     4.253393665158371,
+     10.673240291262134
+    ],
+    "do_nhay": 80.42857142857143,
+    "do_nhay_ktc": [
+     75.85714285714286,
+     84.85714285714285
+    ],
+    "do_dac_hieu": 44.69522240527183,
+    "xet_nghiem": 1568.0,
+    "auc": 0.6832854789362202
+   },
+   "ngau_nhien": {
+    "mat": 24.0,
+    "them": 33.800000000000004,
+    "mat_tren_100": 11.374407582938389,
+    "mat_ktc": [
+     8.324695194269177,
+     14.722222222222221
+    ],
+    "do_nhay": 78.85714285714285,
+    "do_nhay_ktc": [
+     74.92857142857143,
+     82.5
+    ],
+    "do_dac_hieu": 44.514003294892916,
+    "xet_nghiem": 1568.0,
+    "auc": 0.6568489644622264
+   }
+  },
+  "so_sanh": {
+   "toan_bo - chi_doi_seed (Việc 3)": {
+    "chenh_mat": 5.308056872037914,
+    "chenh_mat_ktc": [
+     1.7306472083500002,
+     9.107981221
+    ],
+    "p": 0.0026,
+    "chenh_do_nhay": 4.285714285714292,
+    "chenh_do_nhay_ktc": [
+     -0.285714285714306,
+     8.714285714285722
+    ]
+   },
+   "cua_ta - toan_bo": {
+    "chenh_mat": -3.033175355450237,
+    "chenh_mat_ktc": [
+     -6.985762066225,
+     0.9756639565499992
+    ],
+    "p": 0.1426,
+    "chenh_do_nhay": -3.000000000000014,
+    "chenh_do_nhay_ktc": [
+     -7.357142857142847,
+     1.4285714285714164
+    ],
+    "p_holm": 0.5704
+   },
+   "cua_ta - lwf": {
+    "chenh_mat": -1.2322274881516586,
+    "chenh_mat_ktc": [
+     -4.976536639575,
+     2.571587301174998
+    ],
+    "p": 0.5386,
+    "chenh_do_nhay": -2.0,
+    "chenh_do_nhay_ktc": [
+     -5.858928571428588,
+     1.9285714285714306
+    ],
+    "p_holm": 1.0
+   },
+   "cua_ta - fd": {
+    "chenh_mat": 4.644549763033176,
+    "chenh_mat_ktc": [
+     1.65135387925,
+     7.834101382
+    ],
+    "p": 0.0016,
+    "chenh_do_nhay": -2.4285714285714306,
+    "chenh_do_nhay_ktc": [
+     -5.928571428571416,
+     1.0
+    ]
+   },
+   "cua_ta - nhanh": {
+    "chenh_mat": -2.654028436018957,
+    "chenh_mat_ktc": [
+     -6.990291262,
+     1.775700935
+    ],
+    "p": 0.2444,
+    "chenh_do_nhay": 0.8571428571428612,
+    "chenh_do_nhay_ktc": [
+     -3.7142857142857224,
+     5.357142857142833
+    ],
+    "p_holm": 0.7332000000000001
+   },
+   "cua_ta - ngau_nhien": {
+    "chenh_mat": -4.075829383886256,
+    "chenh_mat_ktc": [
+     -7.3893650048,
+     -0.861244019
+    ],
+    "p": 0.0154,
+    "chenh_do_nhay": 1.5714285714285836,
+    "chenh_do_nhay_ktc": [
+     -1.7857142857142776,
+     4.928571428571445
+    ]
+   }
+  },
+  "duoc_viet_giam_ca_mat": false
+ },
+ "auc_model_goc": 0.642165803718522,
+ "nhat_ky": {
+  "nguong": -0.44934356212615967,
+  "chon": {
+   "toan_bo": [
+    {
+     "phan": 0,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 10,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 9,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 9,
+       "mat": 9
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 11,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 12,
+       "mat": 8
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 13,
+       "mat": 12
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 6
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 6,
+       "mat": 7
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 6,
+       "mat": 7
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 8
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 6,
+       "mat": 13
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 7,
+       "mat": 16
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 5
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 4
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 10,
+       "mat": 6
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 10,
+       "mat": 7
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 11,
+       "mat": 7
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 16,
+       "mat": 14
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 16,
+       "mat": 12
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 14,
+       "mat": 12
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 4
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 7
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 7,
+       "mat": 9
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 12,
+       "mat": 13
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 13,
+       "mat": 11
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 15,
+       "mat": 19
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 16,
+       "mat": 22
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 19,
+       "mat": 6
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 20,
+       "mat": 6
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 22,
+       "mat": 11
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 23,
+       "mat": 8
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 24,
+       "mat": 10
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 23,
+       "mat": 13
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 4
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 0,
+       "mat": 5
+      }
+     ]
+    }
+   ],
+   "lwf": [
+    {
+     "phan": 0,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 13,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 10,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 6,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 16,
+       "mat": 8
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 6,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 6,
+       "mat": 3
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 3.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 9,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 6,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 4,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 13,
+       "mat": 4
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 5,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 5,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 1.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 9,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 7,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 11,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 10,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 7,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 1.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 1.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 8,
+       "mat": 6
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 5,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 5,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 3.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 16,
+       "mat": 5
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 10,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 9,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 14,
+       "mat": 6
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 11,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 9,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      }
+     ]
+    }
+   ],
+   "fd": [
+    {
+     "phan": 0,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 4,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 1.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 5,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 5,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 3.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 1.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 3,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 4
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 4,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 1.0
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 5,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 1,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "lam": 0.3
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 0.3,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 1.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "lam": 3.0,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      }
+     ]
+    }
+   ],
+   "nhanh": [
+    {
+     "phan": 0,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 6,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 13,
+       "mat": 11
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 6
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 15,
+       "mat": 8
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 16,
+       "mat": 12
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 5
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 5,
+       "mat": 5
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 11,
+       "mat": 12
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 7
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 13,
+       "mat": 13
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 14,
+       "mat": 17
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 5
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 4
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 40
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 4
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 40
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 5,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 12,
+       "mat": 11
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 7,
+       "mat": 9
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 13,
+       "mat": 12
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 17,
+       "mat": 14
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 40
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 7
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 7,
+       "mat": 7
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 6,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 8,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 5,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 6,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 40
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 6,
+       "mat": 6
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 8,
+       "mat": 13
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 7,
+       "mat": 9
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 10,
+       "mat": 14
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 10,
+       "mat": 14
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 0,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 3
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 10
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 0,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 6,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 14,
+       "mat": 12
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 10,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 12,
+       "mat": 14
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 15,
+       "mat": 13
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "vong": 20
+     },
+     "expert": null,
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.0003,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "vong": 40,
+       "chon": null,
+       "them": 2,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "vong": 10,
+       "chon": null,
+       "them": 2,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "vong": 20,
+       "chon": null,
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "vong": 40,
+       "chon": null,
+       "them": 3,
+       "mat": 1
+      }
+     ]
+    }
+   ],
+   "cua_ta": [
+    {
+     "phan": 0,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 1
+     },
+     "expert": [
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         2,
+         0
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        0,
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        0,
+        3,
+        1
+       ],
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        0
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        0,
+        1
+       ],
+       "them": 3,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "m": 3
+     },
+     "expert": [
+      0,
+      1,
+      4
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         9,
+         3
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         9,
+         3
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         6,
+         5
+        ],
+        [
+         4,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 9,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        0,
+        1
+       ],
+       "them": 10,
+       "mat": 8
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        0,
+        1,
+        4
+       ],
+       "them": 12,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 9,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        0,
+        5
+       ],
+       "them": 11,
+       "mat": 6
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        0,
+        5,
+        3
+       ],
+       "them": 11,
+       "mat": 6
+      }
+     ]
+    },
+    {
+     "phan": 0,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "m": 2
+     },
+     "expert": [
+      1,
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        1,
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        1,
+        3,
+        4
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        1,
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        1,
+        3,
+        4
+       ],
+       "them": 2,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 2
+     },
+     "expert": [
+      0,
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         3,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        3,
+        0
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        3,
+        0,
+        1
+       ],
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        0,
+        3
+       ],
+       "them": 4,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        0,
+        3,
+        1
+       ],
+       "them": 4,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "m": 3
+     },
+     "expert": [
+      0,
+      4,
+      2
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         13,
+         3
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         3,
+         4
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         12,
+         3
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         8,
+         3
+        ],
+        [
+         5,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 13,
+       "mat": 3
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        0,
+        4
+       ],
+       "them": 13,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        0,
+        4,
+        2
+       ],
+       "them": 14,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 12,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        0,
+        4
+       ],
+       "them": 14,
+       "mat": 7
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        0,
+        4,
+        5
+       ],
+       "them": 16,
+       "mat": 8
+      }
+     ]
+    },
+    {
+     "phan": 1,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "m": 1
+     },
+     "expert": [
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        3,
+        2
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        3,
+        2,
+        4
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        2
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        2,
+        4
+       ],
+       "them": 2,
+       "mat": 0
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 1
+     },
+     "expert": [
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         3,
+         1
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        3,
+        0
+       ],
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        3,
+        0,
+        5
+       ],
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        0
+       ],
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        0,
+        2
+       ],
+       "them": 3,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 2
+     },
+     "expert": [
+      0,
+      5
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         7,
+         4
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         3,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         10,
+         4
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         7,
+         5
+        ],
+        [
+         5,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 7,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        0,
+        1
+       ],
+       "them": 9,
+       "mat": 5
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        0,
+        1,
+        5
+       ],
+       "them": 11,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 10,
+       "mat": 4
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        0,
+        5
+       ],
+       "them": 12,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        0,
+        5,
+        3
+       ],
+       "them": 13,
+       "mat": 6
+      }
+     ]
+    },
+    {
+     "phan": 2,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 1
+     },
+     "expert": [
+      1
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         3,
+         2
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        1,
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        1,
+        3,
+        4
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 5,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        1,
+        3
+       ],
+       "them": 5,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        1,
+        3,
+        4
+       ],
+       "them": 5,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "m": 2
+     },
+     "expert": [
+      1,
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        1,
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        1,
+        3,
+        5
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        1
+       ],
+       "them": 2,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        1,
+        2
+       ],
+       "them": 2,
+       "mat": 1
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 1
+     },
+     "expert": [
+      5
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         6,
+         4
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         6,
+         7
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        5
+       ],
+       "them": 3,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        5,
+        0
+       ],
+       "them": 8,
+       "mat": 7
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        5,
+        0,
+        4
+       ],
+       "them": 9,
+       "mat": 8
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        5
+       ],
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        5,
+        0
+       ],
+       "them": 10,
+       "mat": 9
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        5,
+        0,
+        3
+       ],
+       "them": 8,
+       "mat": 8
+      }
+     ]
+    },
+    {
+     "phan": 3,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 1
+     },
+     "expert": [
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         0,
+         4
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        1,
+        2
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        1,
+        2,
+        3
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 3,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        4
+       ],
+       "them": 2,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        4,
+        5
+       ],
+       "them": 2,
+       "mat": 2
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "1",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 1
+     },
+     "expert": [
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         3,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        1
+       ],
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        1,
+        3
+       ],
+       "them": 4,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        1,
+        3,
+        0
+       ],
+       "them": 4,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 4,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        0
+       ],
+       "them": 4,
+       "mat": 2
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        0,
+        1
+       ],
+       "them": 4,
+       "mat": 3
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "2",
+     "cau_hinh": {
+      "lr": 0.001,
+      "m": 3
+     },
+     "expert": [
+      0,
+      4,
+      3
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         10,
+         1
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         6,
+         2
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         9,
+         3
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         6,
+         6
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         9,
+         3
+        ],
+        [
+         2,
+         1
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 10,
+       "mat": 1
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        0,
+        4
+       ],
+       "them": 12,
+       "mat": 4
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        0,
+        4,
+        2
+       ],
+       "them": 13,
+       "mat": 5
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 9,
+       "mat": 3
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        0,
+        4
+       ],
+       "them": 15,
+       "mat": 7
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        0,
+        4,
+        3
+       ],
+       "them": 17,
+       "mat": 6
+      }
+     ]
+    },
+    {
+     "phan": 4,
+     "buoc": "3",
+     "cau_hinh": {
+      "lr": 0.0003,
+      "m": 1
+     },
+     "expert": [
+      0
+     ],
+     "chi_tiet": [
+      {
+       "lr": 0.0003,
+       "tung_expert_them_mat": [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "lr": 0.001,
+       "tung_expert_them_mat": [
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      {
+       "lr": 0.0003,
+       "m": 1,
+       "chon": [
+        0
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 2,
+       "chon": [
+        0,
+        3
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.0003,
+       "m": 3,
+       "chon": [
+        0,
+        3,
+        2
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 1,
+       "chon": [
+        3
+       ],
+       "them": 1,
+       "mat": 0
+      },
+      {
+       "lr": 0.001,
+       "m": 2,
+       "chon": [
+        3,
+        0
+       ],
+       "them": 1,
+       "mat": 1
+      },
+      {
+       "lr": 0.001,
+       "m": 3,
+       "chon": [
+        3,
+        0,
+        1
+       ],
+       "them": 1,
+       "mat": 0
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

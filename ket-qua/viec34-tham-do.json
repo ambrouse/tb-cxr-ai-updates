@@ -1,0 +1,308 @@
+{
+ "chinh": {
+  "so_voi_toan_bo": {
+   "lwf": {
+    "chenh_mat": -4.247787610619469,
+    "chenh_mat_ktc": [
+     -7.627230151650312,
+     -1.1353711790393015
+    ],
+    "chenh_do_nhay": -0.9285714285714288,
+    "chenh_do_nhay_ktc": [
+     -4.428571428571429,
+     2.7142857142857144
+    ]
+   },
+   "fd": {
+    "chenh_mat": -6.283185840707965,
+    "chenh_mat_ktc": [
+     -9.333471074380165,
+     -3.628682648146074
+    ],
+    "chenh_do_nhay": -3.214285714285714,
+    "chenh_do_nhay_ktc": [
+     -7.357142857142857,
+     0.8571428571428572
+    ]
+   },
+   "nhanh": {
+    "chenh_mat": -0.08849557522123871,
+    "chenh_mat_ktc": [
+     -4.192214293321974,
+     3.9831168831168764
+    ],
+    "chenh_do_nhay": -1.2857142857142858,
+    "chenh_do_nhay_ktc": [
+     -5.571428571428571,
+     3.0
+    ]
+   },
+   "lora": {
+    "chenh_mat": 5.221238938053097,
+    "chenh_mat_ktc": [
+     1.0525166628361295,
+     9.333333333333334
+    ],
+    "chenh_do_nhay": -1.6428571428571423,
+    "chenh_do_nhay_ktc": [
+     -5.928571428571428,
+     2.6428571428571423
+    ]
+   }
+  },
+  "theo_diem_cu": {
+   "chi_doi_seed": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 9.4
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 1.6
+    }
+   },
+   "toan_bo": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 13.0
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 4.800000000000001
+    }
+   },
+   "lwf": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 6.6
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 1.6
+    }
+   },
+   "fd": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 3.6
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 0.0
+    }
+   },
+   "nhanh": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 13.0
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 4.6
+    }
+   },
+   "cua_ta": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 11.8
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 6.800000000000001
+    }
+   },
+   "ngau_nhien": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 13.799999999999999
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 4.8
+    }
+   },
+   "lora": {
+    "nua_thap": {
+     "nguoi": 113,
+     "mat": 15.799999999999999
+    },
+    "nua_cao": {
+     "nguoi": 113,
+     "mat": 13.8
+    }
+   }
+  }
+ },
+ "phu": {
+  "so_voi_toan_bo": {
+   "lwf": {
+    "chenh_mat": -5.876777251184834,
+    "chenh_mat_ktc": [
+     -9.67741935483871,
+     -2.4761413843888076
+    ],
+    "chenh_do_nhay": 0.28571428571428614,
+    "chenh_do_nhay_ktc": [
+     -3.4285714285714284,
+     4.142857142857142
+    ]
+   },
+   "fd": {
+    "chenh_mat": -9.004739336492891,
+    "chenh_mat_ktc": [
+     -12.73605748135147,
+     -5.740740740740741
+    ],
+    "chenh_do_nhay": -3.0000000000000004,
+    "chenh_do_nhay_ktc": [
+     -7.5,
+     1.4999999999999998
+    ]
+   },
+   "nhanh": {
+    "chenh_mat": -0.6635071090047395,
+    "chenh_mat_ktc": [
+     -5.096153846153846,
+     3.6637104293388933
+    ],
+    "chenh_do_nhay": -1.2142857142857142,
+    "chenh_do_nhay_ktc": [
+     -5.642857142857143,
+     3.2160714285714036
+    ]
+   },
+   "lora": {
+    "chenh_mat": 4.454976303317536,
+    "chenh_mat_ktc": [
+     -0.09216589861751147,
+     8.858447488584474
+    ],
+    "chenh_do_nhay": -0.3571428571428568,
+    "chenh_do_nhay_ktc": [
+     -4.642857142857143,
+     3.9285714285714293
+    ]
+   }
+  },
+  "theo_diem_cu": {
+   "chi_doi_seed": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 8.799999999999999
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 1.8
+    }
+   },
+   "toan_bo": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 14.0
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 7.2
+    }
+   },
+   "lwf": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 6.3999999999999995
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 2.4000000000000004
+    }
+   },
+   "fd": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 2.2
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 0.0
+    }
+   },
+   "nhanh": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 13.8
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 6.0
+    }
+   },
+   "cua_ta": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 13.2
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 7.6
+    }
+   },
+   "ngau_nhien": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 14.0
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 5.8
+    }
+   },
+   "lora": {
+    "nua_thap": {
+     "nguoi": 105,
+     "mat": 15.8
+    },
+    "nua_cao": {
+     "nguoi": 106,
+     "mat": 14.8
+    }
+   }
+  }
+ },
+ "giong_diem_cu": {
+  "model_goc": {
+   "tuong_quan_hang": 1.0,
+   "auc_trong_phan": 0.6406661600946556
+  },
+  "chi_doi_seed": {
+   "tuong_quan_hang": 0.8844029204806299,
+   "auc_trong_phan": 0.6591640363790816
+  },
+  "toan_bo": {
+   "tuong_quan_hang": 0.5410733048064337,
+   "auc_trong_phan": 0.7511841703790135
+  },
+  "lwf": {
+   "tuong_quan_hang": 0.7851546267148214,
+   "auc_trong_phan": 0.7348919174530552
+  },
+  "fd": {
+   "tuong_quan_hang": 0.9635260823399995,
+   "auc_trong_phan": 0.6870319697826343
+  },
+  "nhanh": {
+   "tuong_quan_hang": 0.6135276588908236,
+   "auc_trong_phan": 0.7171789654219214
+  },
+  "cua_ta": {
+   "tuong_quan_hang": 0.5928493567073312,
+   "auc_trong_phan": 0.7140333229001492
+  },
+  "ngau_nhien": {
+   "tuong_quan_hang": 0.6750641160434745,
+   "auc_trong_phan": 0.702631174917193
+  },
+  "lora": {
+   "tuong_quan_hang": 0.29903693740382015,
+   "auc_trong_phan": 0.7596373206508773
+  }
+ }
+}

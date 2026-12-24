@@ -1,0 +1,69 @@
+# Code and results: people with tuberculosis lost after updates of chest X-ray AI
+
+This repository reproduces the counts, tables and figures of the manuscript *Same Sensitivity, Different Patients: People with Tuberculosis Lost After Updates of Chest X-ray AI*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8 (under embargo until 22 December 2027).
+
+## Data (not included)
+
+| Data | Source |
+|---|---|
+| Scores and test results of 2,708 people, and their X-ray files | https://doi.org/10.5061/dryad.5tb2rbpcv |
+| TBX11K | https://mmcheng.net/tb/ |
+| Shenzhen and Montgomery sets | https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/ |
+| RAD-DINO encoder, revision 110cbc18 | https://huggingface.co/microsoft/rad-dino |
+
+Put the Dryad CSV file in `du-lieu/`. Each source has its own terms of use. The National Library of Medicine asks users not to pass on the Montgomery and Shenzhen images and to cite the two papers named in the readme files of these sets.
+
+## Part 1: commercial software (NumPy; Matplotlib for figures)
+
+```
+python code/thu_viec2.py                      # tests on synthetic data
+python -I code/viec2.py "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua
+python -I code/bang_hinh.py                   # Tables 1 and 2, Figures 1 to 3
+```
+
+## Part 2: open model (PyTorch, Transformers, pydicom, Pillow, Requests)
+
+```
+python code/viec3/thu.py anh                  # tests on synthetic data; also: nhiet, moe, chay, p, tham_do, lan_luot, ro_ri, lora
+python code/viec3/tai_dryad.py --khoa <file with your Dryad API key>     # download, check and resize the X-ray files
+python code/viec3/dac_trung.py --ra nguon.npz --nlm <folder> --tbx <TBX11K folder>          # features, source data (GPU)
+python code/viec3/dac_trung.py --ra hcm.npz --hcm du-lieu/anh-hcm --csv <CSV>               # features, Ho Chi Minh City (GPU)
+python code/viec3/chay.py --dac-trung nguon.npz hcm.npz --csv <CSV> --goc goc.pt --ra ket-qua/viec34                          # main analysis
+python code/viec3/chay.py --dac-trung nguon.npz hcm.npz --csv <CSV> --goc goc.pt --ra ket-qua/viec34-lan-luot --lan-luot      # one X-ray system at a time
+PY=python code/viec3/chay_lora.sh <working folder>                       # LoRA (GPU), resumable; see the note on temperature
+cp <working folder>/lora.npz ket-qua/viec34-lora.npz
+python code/viec3/chay.py --ra ket-qua/viec34 --gop ket-qua/viec34-lora.npz     # add LoRA; also recalculates all results from the saved scores, without training
+python code/viec3/noi_cu.py --dac-trung nguon.npz hcm.npz --goc goc.pt --ra ket-qua/viec34-noi-cu.json
+python code/viec3/tham_do.py ket-qua/viec34                              # exploratory analyses (Tables S5 to S7)
+python code/kiem_doc_lap.py                   # independent recount of lost and gained cases from the saved scores
+python -I code/bang_hinh4.py                  # Table 3 and Figure 4
+```
+
+| File | Purpose |
+|---|---|
+| `code/viec2.py` | Lost and gained cases between the two commercial versions |
+| `code/viec3/anh.py` | Image processing shared by all datasets |
+| `code/viec3/dac_trung.py` | Labels of each dataset and feature extraction |
+| `code/viec3/moe.py` | Classifier with six experts and the updating methods |
+| `code/viec3/chay.py` | Cross-validation, choice of settings, scoring and bootstrap |
+| `code/viec3/lora.py` | LoRA updates |
+| `code/kiem_doc_lap.py` | Independent recount |
+| `ket-qua/viec2.json` | Results for the commercial software |
+| `ket-qua/viec34.json`, `viec34-lan-luot.json` | Results for the open model |
+| `ket-qua/viec34.npz`, `viec34-lora.npz`, `viec34-lan-luot.npz` | Score of every person from every model and seed |
+
+Temperature: the scripts were written for a shared machine. They pause when its hottest sensor reaches 68 °C and continue below 64 °C, which does not change any result. Many workstations run hotter than that; there, raise `MUC` and `TRAN` in `code/viec3/anh.py` and set `MUC_NHIET` to a file with the two limits, for example `85 80`.
+
+In the result files, `mat` is lost, `them` is gained, `do_nhay` is sensitivity, `ktc` is the 95% confidence interval, `chinh` is the primary and `phu` the secondary number of tests. Methods: `chi_doi_seed` new random seed only, `toan_bo` full retraining, `lwf` Learning without Forgetting, `fd` Focal Distillation, `nhanh` one branch per site, `cua_ta` selected experts (proposed), `ngau_nhien` random experts, `lora` LoRA.
+
+## Versions
+
+Part 1: Python 3.14, NumPy 2.3.5 and 2.5.5, Matplotlib 3.11.2. Part 2: Python 3.12, PyTorch 2.16.0, Transformers 5.27.1, pydicom 3.0.2, Pillow 13.0.0, NumPy 2.5.5, on an MSI EdgeXpert computer (NVIDIA GB10).
+
+This is research code. It is not a medical device and must not be used for diagnosis.
+
+## Author and license
+
+Bảo Nguyễn (https://orcid.org/0009-0001-0897-303X). The code was written with the help of Claude (Anthropic).
+
+The code and result files are released under the MIT License (see `LICENSE`). The datasets and RAD-DINO are not part of this repository and keep their own terms. To cite this work, please cite the manuscript named above; its full reference will be added here once it is published.

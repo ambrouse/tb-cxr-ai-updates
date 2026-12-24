@@ -1,0 +1,8 @@
+{"ma": "pid", "diem_cu": "lunit_3100", "diem_moi": "lunit_3901", "xpert": "xpert_result",
+ "duong": ["1"], "am": ["0"],
+ "nhom": {
+  "gioi": {"cot": "sex", "gia_tri": {"0": "mã 0", "1": "mã 1"}},
+  "tuoi": {"cot": "age_group", "gia_tri": {"1": "dưới 55", "2": "từ 55"}},
+  "tien_su_lao": {"cot": "past_tb", "gia_tri": {"0": "không", "1": "có"}},
+  "trieu_chung": {"bat_ky": ["c", "f", "wl", "ns"]},
+  "he_may": {"cot": "rad_system", "gia_tri": {"1": "JPI", "2": "DRTECH", "3": "Konica Minolta"}}}}
