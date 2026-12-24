@@ -40,7 +40,7 @@ def bang(o, n_nguoi=2708):
 
 chu = ("**A. Primary analysis, number of tests set by the original model at its own threshold" + bang(kq["chinh"])
        + "\n**B. Planned secondary analysis, same proportion tested as with the older commercial version" + bang(kq["phu"])
-       + "\n*Per 100 people with TB detected by the original model. Within each panel, every row uses the same number of tests. Values are means over five random seeds. CI: confidence interval from 10,000 bootstrap samples of people. †Holm-adjusted for the four secondary comparisons. AUC was calculated from the scores of all test folds together, which gives values that are too low for some methods, mainly LoRA; Table S7 shows AUCs within folds.\n")
+       + "\n*Per 100 people with TB detected by the original model. Within each panel, every row uses the same number of tests. Values are means over five random seeds. CI: confidence interval from 10,000 bootstrap samples of people. †Holm-adjusted for the four secondary comparisons. AUC was calculated from the scores of all test folds together, which gives values that are too low for some methods, mainly LoRA; Table S11 shows AUCs within folds.\n")
 (RA / "bang3.md").write_text(chu)
 
 o = kq["chinh"]; ten = [k for k in TEN if k in o["cach"]]

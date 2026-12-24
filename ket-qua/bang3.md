@@ -26,4 +26,4 @@
 | Selected experts (proposed) | 20.8 | 39.0 | 9.9 (6.1 to 14.0) | 81.9 (77.4 to 86.1) | 44.9 | 0.708 |  |  |
 | Random experts (control) | 19.8 | 35.4 | 9.4 (6.8 to 12.1) | 80.9 (77.1 to 84.5) | 44.8 | 0.697 | 0.5 (-2.3 to 3.4) | 0.786 |
 
-*Per 100 people with TB detected by the original model. Within each panel, every row uses the same number of tests. Values are means over five random seeds. CI: confidence interval from 10,000 bootstrap samples of people. †Holm-adjusted for the four secondary comparisons. AUC was calculated from the scores of all test folds together, which gives values that are too low for some methods, mainly LoRA; Table S7 shows AUCs within folds.
+*Per 100 people with TB detected by the original model. Within each panel, every row uses the same number of tests. Values are means over five random seeds. CI: confidence interval from 10,000 bootstrap samples of people. †Holm-adjusted for the four secondary comparisons. AUC was calculated from the scores of all test folds together, which gives values that are too low for some methods, mainly LoRA; Table S11 shows AUCs within folds.

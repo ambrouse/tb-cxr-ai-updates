@@ -15,18 +15,23 @@ This repository reproduces the counts, tables and figures of the manuscript *Sam
 | Data | Source |
 |---|---|
 | Scores and test results of 2,708 people, and their X-ray files | https://doi.org/10.5061/dryad.5tb2rbpcv |
+| Scores of four software versions and Xpert results, Dhaka: files `D6.csv`, `D7.csv`, `Q2.csv`, `Q3.csv` in the folder `2.0 Version Comparison/Data Input`, commit 8c5d4ecd | https://github.com/ZZQin/MachineBGD |
 | TBX11K | https://mmcheng.net/tb/ |
 | Shenzhen and Montgomery sets | https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/ |
 | RAD-DINO encoder, revision 110cbc18 | https://huggingface.co/microsoft/rad-dino |
 
-Put the Dryad CSV file in `du-lieu/`. Each source has its own terms of use. The National Library of Medicine asks users not to pass on the Montgomery and Shenzhen images and to cite the two papers named in the readme files of these sets.
+Put the Dryad CSV file in `du-lieu/` and the four Dhaka files in `du-lieu/dhaka/`. Please do not use the other tables of the Dhaka repository for this purpose: they hold more personal details than are needed. Each source has its own terms of use. The National Library of Medicine asks users not to pass on the Montgomery and Shenzhen images and to cite the two papers named in the readme files of these sets.
 
 ## Part 1: commercial software (NumPy; Matplotlib for figures)
 
 ```
 python code/thu_viec2.py                      # tests on synthetic data
-python -I code/viec2.py "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua
-python -I code/bang_hinh.py                   # Tables 1 and 2, Figures 1 to 3
+python -I code/viec2.py "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua            # Ho Chi Minh City
+python -I code/thu_viec5.py                   # tests on synthetic data
+python -I code/viec5.py dhaka du-lieu/dhaka ket-qua                                                     # Dhaka
+python -I code/viec5.py hcm "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv" code/cot.json ket-qua         # Ho Chi Minh City, lost cases by older-version score
+python -I code/bang_hinh.py                   # Table 1, Table S2, Figure 1
+python -I code/bang_hinh5.py                  # Table 2, Figures 2 and 3
 ```
 
 ## Part 2: open model (PyTorch, Transformers, pydicom, Pillow, Requests)
@@ -42,36 +47,28 @@ PY=python code/viec3/chay_lora.sh <working folder>                       # LoRA 
 cp <working folder>/lora.npz ket-qua/viec34-lora.npz
 python code/viec3/chay.py --ra ket-qua/viec34 --gop ket-qua/viec34-lora.npz     # add LoRA; also recalculates all results from the saved scores, without training
 python code/viec3/noi_cu.py --dac-trung nguon.npz hcm.npz --goc goc.pt --ra ket-qua/viec34-noi-cu.json
-python code/viec3/tham_do.py ket-qua/viec34                              # exploratory analyses (Tables S5 to S7)
+python code/viec3/tham_do.py ket-qua/viec34                              # exploratory analyses (Tables S9 to S11)
 python code/kiem_doc_lap.py                   # independent recount of lost and gained cases from the saved scores
 python -I code/bang_hinh4.py                  # Table 3 and Figure 4
 ```
 
 | File | Purpose |
 |---|---|
-| `code/viec2.py` | Lost and gained cases between the two commercial versions |
+| `code/viec2.py` | Lost and gained cases in Ho Chi Minh City |
+| `code/viec5.py` | Lost and gained cases in Dhaka; first checks that the published accuracy is reproduced |
 | `code/viec3/anh.py` | Image processing shared by all datasets |
 | `code/viec3/dac_trung.py` | Labels of each dataset and feature extraction |
 | `code/viec3/moe.py` | Classifier with six experts and the updating methods |
 | `code/viec3/chay.py` | Cross-validation, choice of settings, scoring and bootstrap |
 | `code/viec3/lora.py` | LoRA updates |
 | `code/kiem_doc_lap.py` | Independent recount |
-| `ket-qua/viec2.json` | Results for the commercial software |
+| `ket-qua/viec2.json`, `viec5-dhaka.json`, `viec5-hcm.json`, `viec5-do-nhay-bang.json` | Results for the commercial software |
 | `ket-qua/viec34.json`, `viec34-lan-luot.json` | Results for the open model |
 | `ket-qua/viec34.npz`, `viec34-lora.npz`, `viec34-lan-luot.npz` | Score of every person from every model and seed |
 
 Temperature: the scripts were written for a shared machine. They pause when its hottest sensor reaches 68 °C and continue below 64 °C, which does not change any result. Many workstations run hotter than that; there, raise `MUC` and `TRAN` in `code/viec3/anh.py` and set `MUC_NHIET` to a file with the two limits, for example `85 80`.
 
-In the result files, `mat` is lost, `them` is gained, `do_nhay` is sensitivity, `ktc` is the 95% confidence interval, `chinh` is the primary and `phu` the secondary number of tests. Methods: `chi_doi_seed` new random seed only, `toan_bo` full retraining, `lwf` Learning without Forgetting, `fd` Focal Distillation, `nhanh` one branch per site, `cua_ta` selected experts (proposed), `ngau_nhien` random experts, `lora` LoRA.
-
-## Part 3: two more public datasets (NumPy)
-
-```
-python -I code/thu_viec5.py                   # tests on synthetic data
-python -I code/viec5.py dhaka <folder with D6.csv, D7.csv, Q2.csv and Q3.csv> ket-qua
-```
-
-The four files are in the folder `2.0 Version Comparison/Data Input` of https://github.com/ZZQin/MachineBGD (commit 8c5d4ecd). Please do not use the other tables of that repository for this purpose: they hold more personal details than are needed.
+In the result files, `mat` or `bi_mat` is lost, `them` or `duoc_them` is gained, `ca_hai_bao` is detected by both, `ca_hai_sot` is missed by both, `nguong` is threshold, `do_nhay` is sensitivity, `ktc` is the 95% confidence interval, `chinh` is the primary and `phu` the secondary number of tests. Methods: `chi_doi_seed` new random seed only, `toan_bo` full retraining, `lwf` Learning without Forgetting, `fd` Focal Distillation, `nhanh` one branch per site, `cua_ta` selected experts (proposed), `ngau_nhien` random experts, `lora` LoRA.
 
 ## Versions
 

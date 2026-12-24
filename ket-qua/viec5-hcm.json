@@ -1,0 +1,32 @@
+{
+ "so_chinh": {
+  "ca_hai_bao": 242,
+  "bi_mat": 11,
+  "duoc_them": 11,
+  "ca_hai_sot": 16,
+  "nguoi_benh": 280,
+  "ban_cu_bat": 253,
+  "ban_moi_bat": 253,
+  "nguong": [
+   0.217,
+   0.48
+  ],
+  "ti_le_mat": 0.043478260869565216,
+  "ktc95": [
+   0.021901012631560635,
+   0.07646154708485663
+  ],
+  "neu_doc_lap": 24.396428571428572
+ },
+ "theo_diem_cu": {
+  "moc": 0.512,
+  "thap_nhat": {
+   "ban_cu_bat": 51,
+   "bi_mat": 10
+  },
+  "con_lai": {
+   "ban_cu_bat": 202,
+   "bi_mat": 1
+  }
+ }
+}

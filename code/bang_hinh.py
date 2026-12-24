@@ -1,4 +1,4 @@
-"""Bảng 1, Bảng 2 và Hình 1-3 cho phần phần mềm thật (Việc 2).
+"""Bảng 1, Bảng S2 (theo nhóm) cho bộ dữ liệu TP.HCM và Hình 1 (người tham gia ở cả hai nơi). Bảng 2, Hình 2 và Hình 3 nằm ở bang_hinh5.py.
 
 Chạy: python -I code/bang_hinh.py   (cần numpy, matplotlib; đọc du-lieu/, ghi vào ket-qua/)
 Mọi con số lấy từ CSV công khai, trừ sơ đồ Hình 1 lấy từ bài gốc (doi 10.1371/journal.pdig.0000813).
@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 GOC = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(GOC / "code"))
-import viec2 as v
+import viec2 as v, viec5 as w
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -18,9 +18,7 @@ cot = json.loads((GOC / "code/cot.json").read_text())
 cu, moi, benh, nhom, _ = v.doc(GOC / "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv", cot)
 dong = list(csv.DictReader(open(GOC / "du-lieu/Lunit_Versions_-_Dryad_Data_Set.csv", encoding="utf-8-sig")))
 kq = json.loads((RA / "viec2.json").read_text())
-KIEU = "lon_hon_hoac_bang"
 MUC, PHU, TRUC, LUOI = "#191919", "#666666", "#c2c2c2", "#e7e7e7"
-MAT, THEM, NEN = "#f47230", "#257de0", "#b0b0b0"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"],
                      "font.size": 9, "text.color": MUC, "axes.labelcolor": PHU, "axes.edgecolor": TRUC,
                      "xtick.color": PHU, "ytick.color": PHU, "axes.linewidth": .8, "svg.fonttype": "none",
@@ -53,7 +51,7 @@ for ten, m, goc in hang:
 print("Bảng 1, ô lệch so với bài gốc:", lech or "không có")
 
 
-# ---------- Bảng 2: bảng chéo hai phiên bản, tách theo nhóm ----------
+# ---------- Bảng S2: bảng chéo hai phiên bản, tách theo nhóm ----------
 def dong2(ten, r):
     lo, hi = r["ktc95"]
     return (f"| {ten} | {sum(r[k] for k in ('ca_hai_bao','bi_mat','duoc_them','ca_hai_sot'))} | {r['ban_cu_bat']} | {r['ca_hai_bao']} | "
@@ -64,11 +62,10 @@ ten_en = {"gioi": ("Sex*", {"mã 0": "code 0", "mã 1": "code 1"}), "tuoi": ("Ag
           "tien_su_lao": ("Past history of TB", {"có": "yes", "không": "no"}), "trieu_chung": ("Any of the four symptoms", {"có": "yes", "không": "no"}),
           "he_may": ("X-ray system", {"JPI": "JPI Healthcare", "DRTECH": "DRTECH", "Konica Minolta": "Konica Minolta"})}
 md = ["| Group | TB, n | Detected by older version | Detected by both | Lost | Gained | Missed by both | Lost / detected by older version (95% CI) |", "|---|---|---|---|---|---|---|---|",
-      dong2("**All, recalibrated threshold (primary)**", kq["so_chinh"]),
-      dong2("All, same number of tests", kq["cung_xet_nghiem"]), dong2("All, threshold not changed", kq["giu_nguong_cu"])]
+      dong2("**All**", kq["so_chinh"])]
 for k, (ten, gt) in ten_en.items():
     md += [dong2(f"{ten}: {gt[g]}", r) for g, r in kq["theo_nhom"][k].items()]
-(RA / "bang2.md").write_text("\n".join(md) + "\n\nGroup rows use the recalibrated threshold and are descriptive only. *Coded 0/1 without labels in the public file.\n")
+(RA / "bang-s2.md").write_text("\n".join(md) + "\n\nThresholds 0.217 and 0.480. Subgroup results are descriptive only. *Coded 0/1 without labels in the public file.\n")
 
 
 def luu(fig, ten):
@@ -77,72 +74,43 @@ def luu(fig, ten):
     plt.close(fig)
 
 
-# ---------- Hình 1: sơ đồ người tham gia ----------
-fig, ax = plt.subplots(figsize=(6.6, 5.6)); ax.set(xlim=(-1, 105), ylim=(0, 100)); ax.axis("off")
+# ---------- Hình 1: sơ đồ người tham gia ở hai nơi ----------
+_, b_dk, _, mot = w.doc_dhaka(GOC / "du-lieu/dhaka")
+D = {"hang": len(b_dk), "hang_lao": int(b_dk.sum()), "lap": int((~mot).sum()), "lap_lao": int(b_dk[~mot].sum()), "nguoi": int(mot.sum()), "lao": int(b_dk[mot].sum())}
+fig, (ax, ax2) = plt.subplots(2, 1, figsize=(6.6, 9.2), gridspec_kw=dict(height_ratios=[108, 68], hspace=.03))
+for a, cao in ((ax, 108), (ax2, 68)):
+    a.set(xlim=(-1, 105), ylim=(0, cao)); a.axis("off")
 
 
-def hop(x, y, w, h, chu, dam=False):
-    ax.add_patch(plt.Rectangle((x, y), w, h, fc="white", ec=PHU, lw=.9))
-    ax.text(x + w / 2, y + h / 2, chu, ha="center", va="center", fontsize=8.5, linespacing=1.35, weight="bold" if dam else "normal")
+def hop(a, x, y, rong, cao, chu, dam=False):
+    a.add_patch(plt.Rectangle((x, y), rong, cao, fc="white", ec=PHU, lw=.9))
+    a.text(x + rong / 2, y + cao / 2, chu, ha="center", va="center", fontsize=8.5, linespacing=1.35, weight="bold" if dam else "normal")
 
 
-def mui(x1, y1, x2, y2):
-    ax.annotate("", (x2, y2), (x1, y1), arrowprops=dict(arrowstyle="-|>", color=PHU, lw=.9, shrinkA=0, shrinkB=0))
+def mui(a, x1, y1, x2, y2):
+    a.annotate("", (x2, y2), (x1, y1), arrowprops=dict(arrowstyle="-|>", color=PHU, lw=.9, shrinkA=0, shrinkB=0))
 
 
-hop(6, 89, 42, 10, "Screened by chest X-ray\nn = 30,135"); hop(6, 67, 42, 10, "Tested with Xpert Ultra\nn = 3,231")
-hop(6, 45, 42, 10, "Valid Xpert Ultra result\nn = 3,160 (305 positive)"); hop(6, 23, 42, 10, "Public dataset, analysed here\nn = 2,708")
-hop(58, 77, 46, 12, "Not tested (testing was offered mainly\nwhen the radiologist suspected TB)\nn = 26,904"); hop(58, 56, 46, 10, "Test failed, not repeated\nn = 71")
-hop(58, 33, 46, 12, "Not included: incomplete demographic\ndata, age under 18 or no X-ray file\nn = 452 (25 positive)*")
-hop(0, 1, 47, 12, "Xpert Ultra positive: n = 280\nprimary analysis", True); hop(53, 1, 47, 12, "Xpert Ultra negative: n = 2,428\nused for number of tests")
-for a, b in ((89, 77), (67, 55), (45, 33)):
-    mui(27, a, 27, b)
+def tach(a, y1, y2, y3):
+    a.plot([27, 27], [y1, y2], color=PHU, lw=.9); a.plot([23.5, 76.5], [y2, y2], color=PHU, lw=.9); mui(a, 23.5, y2, 23.5, y3); mui(a, 76.5, y2, 76.5, y3)
+
+
+ax.text(0, 103, "A. Ho Chi Minh City", weight="bold", fontsize=9.5); ax2.text(0, 63, "B. Dhaka", weight="bold", fontsize=9.5)
+hop(ax, 6, 89, 42, 10, "Screened by chest X-ray\nn = 30,135"); hop(ax, 6, 67, 42, 10, "Tested with Xpert Ultra\nn = 3,231")
+hop(ax, 6, 45, 42, 10, "Valid Xpert Ultra result\nn = 3,160 (305 positive)"); hop(ax, 6, 23, 42, 10, "Public dataset, analysed here\nn = 2,708")
+hop(ax, 58, 77, 46, 12, "Not tested (testing was offered mainly\nwhen the radiologist suspected TB)\nn = 26,904"); hop(ax, 58, 56, 46, 10, "Test failed, not repeated\nn = 71")
+hop(ax, 58, 33, 46, 12, "Not included: incomplete demographic\ndata, age under 18 or no X-ray file\nn = 452 (25 positive)*")
+hop(ax, 0, 1, 47, 12, "Xpert Ultra positive: n = 280\nprimary analysis", True); hop(ax, 53, 1, 47, 12, "Xpert Ultra negative: n = 2,428\nused for number of tests")
+for y1, y2 in ((89, 77), (67, 55), (45, 33)):
+    mui(ax, 27, y1, 27, y2)
 for y in (83, 61, 39):
-    mui(27, y, 58, y)
-ax.plot([27, 27], [23, 18], color=PHU, lw=.9); ax.plot([23.5, 76.5], [18, 18], color=PHU, lw=.9)
-mui(23.5, 18, 23.5, 13); mui(76.5, 18, 76.5, 13)
+    mui(ax, 27, y, 58, y)
+tach(ax, 23, 18, 13)
+hop(ax2, 4, 46, 46, 13, f"Published sample, two Xpert-negative\nfilms for each positive one\nn = {D['hang']:,} ({D['hang_lao']:,} positive)")
+hop(ax2, 58, 34, 46, 13, f"Identifier appears in more than one row\nn = {D['lap']:,} rows ({D['lap_lao']:,} positive),\nused only in a sensitivity analysis")
+hop(ax2, 4, 23, 46, 10, f"One row per identifier, analysed here\nn = {D['nguoi']:,}"); mui(ax2, 27, 46, 27, 33); mui(ax2, 27, 40.5, 58, 40.5)
+hop(ax2, 0, 1, 47, 12, f"Xpert positive: n = {D['lao']:,}\nmain analysis", True); hop(ax2, 53, 1, 47, 12, f"Xpert negative: n = {D['nguoi'] - D['lao']:,}\nused for number of tests"); tach(ax2, 23, 18, 13)
 luu(fig, "hinh1-so-do")
-
-# ---------- Hình 2: điểm cũ và mới của 280 người bệnh ----------
-c, m = cu[benh], moi[benh]
-bc, bm = v.bao(c, v.T_CU, KIEU), v.bao(m, v.T_MOI, KIEU)
-fig, ax = plt.subplots(figsize=(5.4, 5.2))
-ax.grid(color=LUOI, lw=.6); ax.set_axisbelow(True)
-giong = bc == bm
-ax.scatter(c[giong], m[giong], s=24, c=NEN, ec="white", lw=.6, zorder=2, label=f"Same result in both versions (n = {giong.sum()})")
-ax.scatter(c[bc & ~bm], m[bc & ~bm], s=58, c=MAT, marker="v", ec="white", lw=1, zorder=4, label=f"Lost after the update (n = {(bc & ~bm).sum()})")
-ax.scatter(c[~bc & bm], m[~bc & bm], s=58, c=THEM, marker="^", ec="white", lw=1, zorder=4, label=f"Gained after the update (n = {(~bc & bm).sum()})")
-ax.axvline(v.T_CU, color=PHU, lw=1.1, ls=(0, (6, 4)), zorder=3); ax.axhline(v.T_MOI, color=PHU, lw=1.1, ls=(0, (6, 4)), zorder=3)
-ax.set(xlim=(0, 1.01), ylim=(0, 1.01), xlabel="Abnormality score, older version (3.1.0.0)", ylabel="Abnormality score, newer version (3.9.0.1)")
-hopn = dict(facecolor="white", edgecolor="none", pad=1.5, alpha=.9)
-ax.text(v.T_CU + .012, .02, "threshold 0.217", color=PHU, fontsize=8, bbox=hopn, zorder=5)
-ax.text(.99, v.T_MOI - .018, "threshold 0.480", color=PHU, fontsize=8, ha="right", va="top", bbox=hopn, zorder=5)
-ax.spines[["top", "right"]].set_visible(False)
-ax.legend(loc="lower center", bbox_to_anchor=(.5, 1.0), frameon=False, fontsize=8.5, handletextpad=.4, labelspacing=.35)
-luu(fig, "hinh2-diem-hai-ban")
-
-# ---------- Hình 3: số ca mất / được thêm khi đổi ngưỡng bản mới ----------
-ng = np.unique(moi)
-xn = np.array([(moi >= t).sum() for t in ng]); mat = np.array([(bc & (m < t)).sum() for t in ng]); them = np.array([(~bc & (m >= t)).sum() for t in ng])
-fig, ax = plt.subplots(figsize=(6.4, 4.0))
-ax.grid(axis="y", color=LUOI, lw=.6); ax.set_axisbelow(True)
-ax.plot(xn, mat, color=MAT, lw=2, drawstyle="steps-post", zorder=4); ax.plot(xn, them, color=THEM, lw=2, drawstyle="steps-post", zorder=4)
-ax.set(xlim=(1200, 2400), ylim=(0, 50), xlabel="People sent for a sputum test by the newer version", ylabel="People with TB")
-ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda x, _: f"{int(x):,}"))
-diem = [(kq["cung_xet_nghiem"]["ban_moi"], kq["cung_xet_nghiem"]["bi_mat"], "Same number of tests\nas older version", "right"),
-        (int((moi >= v.T_MOI).sum()), kq["so_chinh"]["bi_mat"], "Recalibrated\n(threshold 0.480)", "left"),
-        (int((moi >= v.T_CU).sum()), kq["giu_nguong_cu"]["bi_mat"], "Threshold not changed\n(0.217)", "right")]
-for x, y, chu, ben in diem:
-    ax.axvline(x, color=PHU, lw=1.1, ls=(0, (6, 4)), zorder=1)
-    ax.text(x + (8 if ben == "left" else -8), 49.5, f"{chu}\n{x:,} tests", ha=ben, va="top", fontsize=8, color=PHU, bbox=hopn, zorder=5)
-    ax.scatter([x], [y], s=46, c=MAT, ec="white", lw=1.2, zorder=6)
-    ax.text(x - 10, y + (1.2 if y == 1 else -1.1), f"{y} lost", ha="right", va="bottom" if y == 1 else "top", fontsize=8.5, zorder=3, bbox=dict(facecolor="white", edgecolor="none", pad=.8))
-ax.spines[["top", "right"]].set_visible(False)
-ax.legend([plt.Line2D([], [], color=MAT, lw=2), plt.Line2D([], [], color=THEM, lw=2)],
-          ["Lost: detected by older version, missed by newer", "Gained: missed by older version, detected by newer"],
-          loc="lower center", bbox_to_anchor=(.5, 1.0), frameon=False, fontsize=8.5, ncols=1, labelspacing=.3)
-luu(fig, "hinh3-theo-so-xet-nghiem")
-
 
 # ---------- kiểm tra chéo ----------
 def auc(d, y):
@@ -151,5 +119,3 @@ def auc(d, y):
 
 
 print("AUC cũ/mới:", round(auc(cu, benh), 3), round(auc(moi, benh), 3), "(bài gốc 0,76 và 0,78)")
-print("Trung vị người bệnh cũ/mới:", np.median(c), np.median(m))
-print("Hình 3 khớp JSON:", all(int(mat[xn == x][0]) == y for x, y, *_ in diem if (xn == x).any()), [int((xn == x).sum()) for x, *_ in diem])

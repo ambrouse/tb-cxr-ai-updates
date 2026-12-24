@@ -1,0 +1,26 @@
+{
+ "INSIGHT CXR 3.1.0.0 to 3.9.0.1": {
+  "nguong": 0.481,
+  "ban_cu_bat": 253,
+  "ban_moi_bat": 253,
+  "bi_mat": 11,
+  "duoc_them": 11,
+  "ti_le_mat": 0.043478260869565216
+ },
+ "CAD4TB 6 to 7": {
+  "nguong": 48.25,
+  "ban_cu_bat": 2752,
+  "ban_moi_bat": 2752,
+  "bi_mat": 105,
+  "duoc_them": 105,
+  "ti_le_mat": 0.03815406976744186
+ },
+ "qXR 2 to 3": {
+  "nguong": 59.0,
+  "ban_cu_bat": 2760,
+  "ban_moi_bat": 2766,
+  "bi_mat": 85,
+  "duoc_them": 91,
+  "ti_le_mat": 0.030797101449275364
+ }
+}
