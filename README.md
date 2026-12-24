@@ -1,6 +1,6 @@
 # Code and results: tuberculosis cases missed after updates of chest X-ray AI software
 
-This repository reproduces the counts, tables and figures of the manuscript *Tuberculosis cases missed after updates of chest X-ray artificial intelligence software: a retrospective diagnostic accuracy study*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8 (under embargo until 22 December 2027); the registered file is included here.
+This repository reproduces the counts, tables and figures of the manuscript *Tuberculosis cases missed after updates of chest X-ray artificial intelligence software: a retrospective diagnostic accuracy study*. Code comments and most file names are in Vietnamese; the tables below explain them. The analysis plan is registered at https://osf.io/95ys8; the registered file is included here.
 
 ## Plans
 
